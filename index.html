@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Basket | Vegetable Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">🥬 Fresh Basket</a>
+    <nav><a href="#home">Home</a><a href="#products">Vegetables</a><a href="#about">About</a></nav>
+    <button class="cart-button" id="cartButton">🛒 Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">FRESH • LOCAL • HEALTHY</p>
+        <h1>Fresh vegetables<br>for your family.</h1>
+        <p>Choose fresh picks for your everyday meals. Simple shopping, right at your fingertips.</p>
+        <a class="primary-button" href="#products">Shop vegetables</a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of fresh vegetables">🥕 🥦 🍅<br>🥬 🫑 🧅</div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR MARKET</p><h2>Today's fresh picks</h2></div>
+        <input id="searchInput" type="search" placeholder="Search vegetables..." aria-label="Search vegetables">
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All</button>
+        <button class="filter" data-category="Leafy">Leafy</button>
+        <button class="filter" data-category="Daily">Daily use</button>
+        <button class="filter" data-category="Other">Other</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div><p class="eyebrow">WHY FRESH BASKET?</p><h2>Good food starts<br>with fresh choices.</h2></div>
+      <p>Our demo store makes it easy to browse vegetables, search for your favourites and add items to your cart. Product prices and cart actions are sample frontend data.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Fresh Basket · Fresh choices, every day.</footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
